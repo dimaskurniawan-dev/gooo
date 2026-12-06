@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f7f7fa">
+<title>Ringkasan · Luma Studio</title>
+<link rel="icon" href="./assets/luma.svg" type="image/svg+xml">
+<link rel="stylesheet" href="./styles.css">
+<script src="./app.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Langsung ke konten</a>
+<div class="scrim" id="scrim"></div>
+<aside class="sidebar" id="sidebar">
+  <div class="brand"><img src="./assets/luma.svg" width="38" height="38" alt=""><strong>Luma<span>.</span></strong></div>
+  <div class="store"><span class="store-icon" data-icon="store"></span><div><strong>Studio Dimas</strong><small>Toko produk digital</small></div></div>
+  <div class="group-label">WORKSPACE</div>
+  <nav id="nav" aria-label="Navigasi utama"></nav>
+  <div class="sidebar-bottom"><button class="settings-link" data-view="pengaturan"><i data-icon="settings"></i>Pengaturan</button>
+  <div class="profile"><span class="avatar">DK</span><div><strong>Dimas Kurniawan</strong><small>Pemilik toko</small></div></div></div>
+</aside>
+<div class="shell">
+  <header><div class="crumb"><button class="mobile-menu iconbtn" id="menu" aria-label="Buka navigasi" aria-controls="sidebar" aria-expanded="false"><i data-icon="menu"></i></button><span class="desktop-icon" data-icon="panel"></span><span class="sep"></span><span>Workspace</span><span class="slash">/</span><b id="crumb">Ringkasan</b></div><div class="tools"><button class="search-btn" id="search" aria-label="Cari di workspace"><i data-icon="search"></i><span>Cari di workspace</span><kbd>⌘ K</kbd></button><span class="avatar compact" aria-label="Dimas Kurniawan">DK</span></div></header>
+  <main id="main" tabindex="-1"></main>
+</div>
+<dialog id="dialog"><div id="dialog-content"></div></dialog>
+<div class="toast" id="toast" role="status"></div>
+</body></html>
